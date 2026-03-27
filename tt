@@ -1,0 +1,38 @@
+
+# Telegram Bot
+
+Python-da yozilgan to'liq Telegram boti.
+
+## Xususiyatlari
+
+✅ Xabarlarni yuborish va saqlash
+✅ Buyruqlarni boshqarish
+✅ SQLite ma'lumotlar bazasi
+✅ Fayllarni qayta ishlash
+✅ Inline tugmalar
+
+## O'rnatish
+
+```bash
+pip install -r requirements.txt
+```
+
+## Ishga tushirish
+
+```bash
+python telegram_bot.py
+```
+
+## Konfiguratsiya
+
+`telegram_bot.py` faylida tokenni o'zgartiring:
+```python
+TOKEN = "YOUR_BOT_TOKEN_HERE"
+```
+
+## Buyruqlar
+
+- `/start` - Botni boshlash
+- `/help` - Yordam
+- `/stats` - Statistika
+- `/clear` - Ma'lumotlarni o'chirish
